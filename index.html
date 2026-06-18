@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Yash Koshtha | Full Stack Developer Portfolio</title>
+    <meta name="description" content="Portfolio website of Yash Koshtha, Computer Science student and aspiring Full Stack Web Developer.">
+    <meta name="keywords" content="Yash Koshtha, Portfolio, Web Developer, HTML, CSS, JavaScript, Full Stack Developer">
+    <meta name="author" content="Yash Koshtha">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Yash Koshtha Portfolio">
+    <meta property="og:description" content="Personal Portfolio Website">
+    <meta property="og:type" content="website">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            line-height:1.6;
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            padding:20px;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+        }
+
+        nav a:focus,
+        button:focus,
+        input:focus,
+        textarea:focus{
+            outline:3px solid #ffcc00;
+        }
+
+        main{
+            max-width:1100px;
+            margin:auto;
+            padding:20px;
+        }
+
+        section{
+            background:white;
+            margin:20px 0;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        .project-card{
+            border:1px solid #ddd;
+            padding:15px;
+            margin-top:10px;
+            border-radius:8px;
+        }
+
+        form{
+            display:flex;
+            flex-direction:column;
+            gap:15px;
+        }
+
+        input, textarea{
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        button{
+            background:#222;
+            color:white;
+            border:none;
+            padding:12px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#444;
+        }
+
+        footer{
+            text-align:center;
+            background:#222;
+            color:white;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        .skip-link{
+            position:absolute;
+            left:-999px;
+            top:auto;
+        }
+
+        .skip-link:focus{
+            left:10px;
+            top:10px;
+            background:#fff;
+            padding:10px;
+            z-index:1000;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <!-- Header -->
+    <header role="banner">
+        <h1>Yash Koshtha</h1>
+        <p>Full Stack Web Developer | CSE Student</p>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+
+        <!-- About Section -->
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>
+                Hello! I am Yash Koshtha, a Computer Science Engineering
+                student passionate about Full Stack Development, Web Design,
+                and Machine Learning.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills</h2>
+
+            <article>
+                <h3>Frontend</h3>
+                <p>HTML5, CSS3, JavaScript</p>
+            </article>
+
+            <article>
+                <h3>Backend</h3>
+                <p>Node.js, Express.js</p>
+            </article>
+
+            <article>
+                <h3>Database</h3>
+                <p>MySQL, MongoDB</p>
+            </article>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+
+            <article class="project-card">
+                <h3>Task Management App</h3>
+                <p>
+                    A responsive web application for creating,
+                    updating and tracking tasks.
+                </p><br>
+                <a href="https://yash-koshtha.github.io/taskmanagerweb/" target="_blank" aria-label="task management app">
+                    <input type="button" value="View Project">
+                </a>
+            </article>
+
+            <article class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    Personal portfolio built with semantic HTML5,
+                    CSS and JavaScript.
+                </p><br>
+                <a href="https://yash-koshtha.github.io/LocalRepo/" target="_blank" aria-label="portfolio website">
+                    <input type="button" value="View Project">
+                </a>
+            </article>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+
+            <form aria-label="Contact Form">
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    aria-required="true">
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    aria-required="true">
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    aria-required="true"></textarea>
+
+                <button type="submit" aria-label="Send Message">
+                    Send Message
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 Yash Koshtha. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
